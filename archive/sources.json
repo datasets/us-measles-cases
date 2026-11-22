@@ -1,0 +1,37 @@
+{
+  "retrieved": "2026-11-22",
+  "files": [
+    {
+      "name": "MeaslesCasesHistory.json",
+      "url": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesHistory.json",
+      "bytes": 2110,
+      "sha256": "b2e077974623c3a64bc6691431287a85ed2bda212a27b84dbdc1b5ea561446ce",
+      "lastModified": "Fri, 20 Nov 2026 11:26:35 GMT",
+      "lastUpdated": "November 19, 2026"
+    },
+    {
+      "name": "MeaslesCasesYear.json",
+      "url": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesYear.json",
+      "bytes": 6018,
+      "sha256": "0da6633c2a141365bae8e6732adad18620680296430bef02f87349c294504435",
+      "lastModified": "Fri, 20 Nov 2026 11:27:00 GMT",
+      "lastUpdated": "November 19, 2026"
+    },
+    {
+      "name": "MeaslesCasesWeekly.json",
+      "url": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesWeekly.json",
+      "bytes": 16809,
+      "sha256": "3e832cff629dc7d5d09decfccbad7c7e82851f7b4aa4c02941f8b78736120c72",
+      "lastModified": "Fri, 20 Nov 2026 11:26:44 GMT",
+      "lastUpdated": "November 19, 2026"
+    },
+    {
+      "name": "MeaslesCasesMap.json",
+      "url": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesMap.json",
+      "bytes": 26450,
+      "sha256": "18d56bc6dc1dd50b45fba8a4068de99f3db41b51c3120b9ef353c21eddedbd05",
+      "lastModified": "Fri, 20 Nov 2026 11:26:28 GMT",
+      "lastUpdated": "November 19, 2026"
+    }
+  ]
+}
