@@ -1,18 +1,18 @@
-Confirmed measles cases in the United States, as reported by the Centers for Disease Control and Prevention (CDC). Three tables: cases per year since 1962, cases per week of rash onset since January 2022, and cases among US residents by state or jurisdiction for 2024 to 2026. Units are counts of confirmed cases. The current snapshot is CDC's update of 20 November 2026, covering reports received by noon on Thursday 19 November 2026; 2025 and 2026 are provisional, and 2026 is the year to date.
+Confirmed measles cases in the United States, as reported by the Centers for Disease Control and Prevention (CDC). Three tables: cases per year since 1962, cases per week of rash onset since January 2022, and cases among US residents by state or jurisdiction for the latest three years. Units are counts of confirmed cases. Numbers quoted below are from CDC's update of 20 November 2026 (data as of 19 November 2026). The CSVs are refreshed weekly, and `archive/sources.json` gives the date of the current data. The latest two years are provisional, and the current year is the year to date.
 
 Updated weekly by a scheduled job that fetches CDC's files and rebuilds the tables.
 
 ## What stands out
 
-In 2026 so far the US has had 5,838 confirmed measles cases, more than all 4,485 cases in the 25 years from 2000 to 2024 combined. It is the highest yearly count since 1991, when there were 9,643. The 2026 figure is provisional and still rising.
+As of CDC's 19 November 2026 data, the US had 5,838 confirmed measles cases, more than all 4,485 cases in the 25 years from 2000 to 2024 combined. It is the highest yearly count since 1991, when there were 9,643. The 2026 figure is provisional and still rising.
 
 CDC's page now says that sustained measles spread lasting at least 12 months led the US to lose its measles elimination status in 2026. The Pan American Health Organization (PAHO) announced on 17 November 2026 that endemic transmission had been re-established in Bolivia, Mexico and the United States, so all three lost elimination status ([PAHO announcement](https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards)). That decision rests on one virus lineage circulating for 12 months or more, not on the case counts here.
 
 ## Data
 
-- `data/annual-cases.csv`: `year`, `cases`, `provisional`. One row per year, 1962 to the current year (65 rows). Cases include international visitors diagnosed in the US. `provisional` is true for the latest two years, which CDC labels preliminary and subject to change.
-- `data/weekly-cases.csv`: `week_start`, `week_end`, `mmwr_year`, `mmwr_week`, `cases`, `cumulative`. One row per MMWR week (Sunday to Saturday) of rash onset, from the week starting 2 January 2022 (255 rows). `mmwr_year` is the year containing the week's Wednesday, and `mmwr_week` and `cumulative` are derived; weekly sums equal the annual totals for every year (the build checks this).
-- `data/state-cases.csv`: `jurisdiction`, `year`, `cases`. Cases among US residents by reporting jurisdiction for the last three years CDC publishes (52 jurisdictions: the 50 states, the District of Columbia, and New York City, which is counted separately from New York State). In 2026 so far, 5,820 resident cases were reported by 47 jurisdictions; the other 18 national cases were in international visitors.
+- `data/annual-cases.csv`: `year`, `cases`, `provisional`. One row per year, 1962 to the current year. Cases include international visitors diagnosed in the US. `provisional` is true for the latest two years, which CDC labels preliminary and subject to change.
+- `data/weekly-cases.csv`: `week_start`, `week_end`, `mmwr_year`, `mmwr_week`, `cases`, `cumulative`. One row per MMWR week (Sunday to Saturday) of rash onset, from the week starting 2 January 2022, growing weekly. `mmwr_year` is the year containing the week's Wednesday, and `mmwr_week` and `cumulative` are derived; weekly sums equal the annual totals for every year (the build checks this).
+- `data/state-cases.csv`: `jurisdiction`, `year`, `cases`. Cases among US residents by reporting jurisdiction for the last three years CDC publishes (52 jurisdictions: the 50 states, the District of Columbia, and New York City, which is counted separately from New York State). As of 19 November 2026, 5,820 resident cases were reported by 47 jurisdictions; the other 18 national cases were in international visitors.
 
 Caveats:
 
