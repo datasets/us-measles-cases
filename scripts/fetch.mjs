@@ -12,8 +12,9 @@
 //
 // Then writes archive/sources.json (URL, bytes, sha256, Last-Modified, retrieval
 // date, CDC's lastUpdated) and leaves the build to scripts/build.mjs.
-// CDC's CDN refuses some custom User-Agent strings, so Node's default fetch
-// User-Agent is used; no personal details are sent.
+// Requests carry an identified User-Agent with a project contact. CDC's CDN
+// refuses Node's default "node" User-Agent (HTTP 403 from GitHub Actions since
+// Nov 2026) but accepts this one; no personal details are sent.
 
 import { createHash } from "node:crypto";
 import { writeFileSync } from "node:fs";
@@ -22,12 +23,13 @@ import { fileURLToPath } from "node:url";
 
 const ARCHIVE = join(dirname(fileURLToPath(import.meta.url)), "..", "archive");
 const BASE = "https://www.cdc.gov/wcms/vizdata/measles";
+const UA = "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)";
 const FILES = ["MeaslesCasesHistory.json", "MeaslesCasesYear.json", "MeaslesCasesWeekly.json", "MeaslesCasesMap.json"];
 
 const out = { retrieved: new Date().toISOString().slice(0, 10), files: [] };
 for (const name of FILES) {
   const url = `${BASE}/${name}`;
-  const res = await fetch(url);
+  const res = await fetch(url, { headers: { "User-Agent": UA } });
   if (!res.ok) throw new Error(`${name}: HTTP ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
   const parsed = JSON.parse(buf.toString("utf8")); // fail before writing if CDC served an error page
