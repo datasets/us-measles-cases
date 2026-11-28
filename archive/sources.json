@@ -1,37 +1,37 @@
 {
-  "retrieved": "2026-11-22",
+  "retrieved": "2026-11-28",
   "files": [
     {
       "name": "MeaslesCasesHistory.json",
       "url": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesHistory.json",
       "bytes": 2110,
-      "sha256": "b2e077974623c3a64bc6691431287a85ed2bda212a27b84dbdc1b5ea561446ce",
-      "lastModified": "Fri, 20 Nov 2026 11:26:35 GMT",
-      "lastUpdated": "November 19, 2026"
+      "sha256": "eab2ac272f584a8de014545a26af3cfc89afa171e451e11fcd8f274e7d1047cb",
+      "lastModified": "Wed, 25 Nov 2026 16:13:41 GMT",
+      "lastUpdated": "November 24, 2026"
     },
     {
       "name": "MeaslesCasesYear.json",
       "url": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesYear.json",
       "bytes": 6018,
-      "sha256": "0da6633c2a141365bae8e6732adad18620680296430bef02f87349c294504435",
-      "lastModified": "Fri, 20 Nov 2026 11:27:00 GMT",
-      "lastUpdated": "November 19, 2026"
+      "sha256": "8f70d8e97688db192e0a414aac219be922e1e4a7afafbb629e75452d6f6e0e59",
+      "lastModified": "Wed, 25 Nov 2026 16:13:31 GMT",
+      "lastUpdated": "November 24, 2026"
     },
     {
       "name": "MeaslesCasesWeekly.json",
       "url": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesWeekly.json",
-      "bytes": 16809,
-      "sha256": "3e832cff629dc7d5d09decfccbad7c7e82851f7b4aa4c02941f8b78736120c72",
-      "lastModified": "Fri, 20 Nov 2026 11:26:44 GMT",
-      "lastUpdated": "November 19, 2026"
+      "bytes": 16876,
+      "sha256": "37d71424cf2ab542c1abb0135f4757c86009dbc8365c99b9d31e1e5a5881342a",
+      "lastModified": "Wed, 25 Nov 2026 15:13:47 GMT",
+      "lastUpdated": "November 24, 2026"
     },
     {
       "name": "MeaslesCasesMap.json",
       "url": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesMap.json",
-      "bytes": 26450,
-      "sha256": "18d56bc6dc1dd50b45fba8a4068de99f3db41b51c3120b9ef353c21eddedbd05",
-      "lastModified": "Fri, 20 Nov 2026 11:26:28 GMT",
-      "lastUpdated": "November 19, 2026"
+      "bytes": 26454,
+      "sha256": "291cc6697b7cb9a8852d3807616eab907f4c54d4c69236aa23d70a0c1f28742c",
+      "lastModified": "Wed, 25 Nov 2026 15:13:35 GMT",
+      "lastUpdated": "November 24, 2026"
     }
   ]
 }

@@ -40,19 +40,19 @@ Idaho,2025,14
 Idaho,2026,4
 Illinois,2024,67
 Illinois,2025,14
-Illinois,2026,29
+Illinois,2026,30
 Indiana,2024,1
 Indiana,2025,10
-Indiana,2026,170
+Indiana,2026,228
 Iowa,2024,0
 Iowa,2025,9
-Iowa,2026,53
+Iowa,2026,58
 Kansas,2024,0
 Kansas,2025,91
-Kansas,2026,18
+Kansas,2026,25
 Kentucky,2024,0
 Kentucky,2025,13
-Kentucky,2026,219
+Kentucky,2026,220
 Louisiana,2024,2
 Louisiana,2025,3
 Louisiana,2026,1
@@ -109,7 +109,7 @@ North Dakota,2025,36
 North Dakota,2026,38
 Ohio,2024,7
 Ohio,2025,40
-Ohio,2026,235
+Ohio,2026,259
 Oklahoma,2024,1
 Oklahoma,2025,17
 Oklahoma,2026,1
@@ -118,7 +118,7 @@ Oregon,2025,1
 Oregon,2026,57
 Pennsylvania,2024,6
 Pennsylvania,2025,16
-Pennsylvania,2026,1605
+Pennsylvania,2026,1656
 Rhode Island,2024,0
 Rhode Island,2025,1
 Rhode Island,2026,1
@@ -139,10 +139,10 @@ Utah,2025,189
 Utah,2026,536
 Vermont,2024,1
 Vermont,2025,2
-Vermont,2026,5
+Vermont,2026,14
 Virginia,2024,1
 Virginia,2025,6
-Virginia,2026,184
+Virginia,2026,229
 Washington,2024,6
 Washington,2025,11
 Washington,2026,58
