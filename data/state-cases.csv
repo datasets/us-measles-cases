@@ -28,10 +28,10 @@ District of Columbia,2025,0
 District of Columbia,2026,1
 Florida,2024,11
 Florida,2025,8
-Florida,2026,149
+Florida,2026,150
 Georgia,2024,5
 Georgia,2025,10
-Georgia,2026,25
+Georgia,2026,29
 Hawaii,2024,0
 Hawaii,2025,2
 Hawaii,2026,0
@@ -40,19 +40,19 @@ Idaho,2025,14
 Idaho,2026,4
 Illinois,2024,67
 Illinois,2025,14
-Illinois,2026,30
+Illinois,2026,31
 Indiana,2024,1
 Indiana,2025,10
-Indiana,2026,228
+Indiana,2026,324
 Iowa,2024,0
 Iowa,2025,9
-Iowa,2026,58
+Iowa,2026,61
 Kansas,2024,0
 Kansas,2025,91
 Kansas,2026,25
 Kentucky,2024,0
 Kentucky,2025,13
-Kentucky,2026,220
+Kentucky,2026,262
 Louisiana,2024,2
 Louisiana,2025,3
 Louisiana,2026,1
@@ -70,16 +70,16 @@ Michigan,2025,29
 Michigan,2026,30
 Minnesota,2024,65
 Minnesota,2025,26
-Minnesota,2026,203
+Minnesota,2026,245
 Mississippi,2024,0
 Mississippi,2025,0
 Mississippi,2026,0
 Missouri,2024,2
 Missouri,2025,6
-Missouri,2026,25
+Missouri,2026,34
 Montana,2024,0
 Montana,2025,36
-Montana,2026,8
+Montana,2026,11
 Nebraska,2024,0
 Nebraska,2025,5
 Nebraska,2026,1
@@ -97,7 +97,7 @@ New Mexico,2025,100
 New Mexico,2026,18
 New York,2024,1
 New York,2025,26
-New York,2026,273
+New York,2026,344
 New York City,2024,13
 New York City,2025,15
 New York City,2026,7
@@ -109,7 +109,7 @@ North Dakota,2025,36
 North Dakota,2026,38
 Ohio,2024,7
 Ohio,2025,40
-Ohio,2026,259
+Ohio,2026,276
 Oklahoma,2024,1
 Oklahoma,2025,17
 Oklahoma,2026,1
@@ -118,13 +118,13 @@ Oregon,2025,1
 Oregon,2026,57
 Pennsylvania,2024,6
 Pennsylvania,2025,16
-Pennsylvania,2026,1656
+Pennsylvania,2026,1788
 Rhode Island,2024,0
 Rhode Island,2025,1
 Rhode Island,2026,1
 South Carolina,2024,1
 South Carolina,2025,333
-South Carolina,2026,670
+South Carolina,2026,671
 South Dakota,2024,1
 South Dakota,2025,16
 South Dakota,2026,11
@@ -139,10 +139,10 @@ Utah,2025,189
 Utah,2026,536
 Vermont,2024,1
 Vermont,2025,2
-Vermont,2026,14
+Vermont,2026,16
 Virginia,2024,1
 Virginia,2025,6
-Virginia,2026,229
+Virginia,2026,232
 Washington,2024,6
 Washington,2025,11
 Washington,2026,58
@@ -151,7 +151,7 @@ West Virginia,2025,0
 West Virginia,2026,2
 Wisconsin,2024,1
 Wisconsin,2025,36
-Wisconsin,2026,657
+Wisconsin,2026,1133
 Wyoming,2024,0
 Wyoming,2025,15
 Wyoming,2026,2

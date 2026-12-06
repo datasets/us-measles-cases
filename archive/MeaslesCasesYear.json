@@ -1,7 +1,8 @@
 {
-"lastUpdated": "November 24, 2026",
-"lastUpdated_esp": "24 de noviembre del 2026",
-"data": [{"year":"1985","cases":"2822","filter":"1985-Present*","filter_esp":"1985-Presente*"},
+"lastUpdated": "December 03, 2026",
+"lastUpdated_esp": "3 de diciembre del 2026",
+"data": [{"cases":"1","filter":"1985-Present*","filter_esp":"1985-Presente*"},
+{"year":"1985","cases":"2822","filter":"1985-Present*","filter_esp":"1985-Presente*"},
 {"year":"1986","cases":"6255","filter":"1985-Present*","filter_esp":"1985-Presente*"},
 {"year":"1987","cases":"3652","filter":"1985-Present*","filter_esp":"1985-Presente*"},
 {"year":"1988","cases":"3410","filter":"1985-Present*","filter_esp":"1985-Presente*"},
@@ -68,7 +69,7 @@
 {"year":"2024","cases":"285","filter":"2000-Present*","filter_esp":"2000-Presente*"},
 {"year":"2025","cases":"2289","filter":"1985-Present*","filter_esp":"1985-Presente*"},
 {"year":"2025","cases":"2289","filter":"2000-Present*","filter_esp":"2000-Presente*"},
-{"year":"2026","cases":"6039","filter":"1985-Present*","filter_esp":"1985-Presente*"},
-{"year":"2026","cases":"6039","filter":"2000-Present*","filter_esp":"2000-Presente*"}]
+{"year":"2026","cases":"6943","filter":"1985-Present*","filter_esp":"1985-Presente*"},
+{"year":"2026","cases":"6943","filter":"2000-Present*","filter_esp":"2000-Presente*"}]
 }
 

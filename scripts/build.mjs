@@ -40,7 +40,7 @@ for (const r of annual) r.provisional = r.year >= latestYear - 1;
 const byYear = new Map(annual.map((r) => [r.year, r.cases]));
 
 // Cross-check against CDC's separate 1985-on file.
-for (const r of json("MeaslesCasesYear.json").data.filter((d) => d.filter === "1985-Present*")) {
+for (const r of json("MeaslesCasesYear.json").data.filter((d) => d.filter === "1985-Present*" && d.year)) {
   if (int(r.cases) !== byYear.get(int(r.year))) throw new Error(`MeaslesCasesYear disagrees for ${r.year}`);
 }
 write("annual-cases.csv", annual, ["year", "cases", "provisional"]);
