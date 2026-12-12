@@ -1,7 +1,7 @@
 {
   "name": "us-measles-cases",
   "title": "US Measles Cases (CDC)",
-  "description": "Confirmed measles cases in the United States as reported by the Centers for Disease Control and Prevention (CDC): cases per year since 1962, cases per week of rash onset since 2022, and cases among US residents by state or jurisdiction for the last three years. The latest two years are provisional and the current year is year to date. Updated weekly from CDC's Measles Cases and Outbreaks page.",
+  "description": "The US has had nearly 8,000 measles cases in 2026 so far, the most since 1991 and up from 59 in 2023. Confirmed cases each year since 1962, each week since 2022 and by state, from the CDC, updated weekly.",
   "status": "monitored",
   "homepage": "https://www.cdc.gov/measles/data-research/index.html",
   "keywords": ["measles", "public health", "infectious disease", "vaccination", "CDC", "United States"],
@@ -91,19 +91,66 @@
   "views": [
     {
       "name": "annual-cases-chart",
-      "title": "Confirmed US measles cases per year (log scale)",
-      "resources": ["annual-cases"],
+      "title": "US measles cases in 2026 are the highest since 1991",
+      "resources": [
+        "annual-cases"
+      ],
       "specType": "vega-lite",
       "spec": {
         "width": "container",
         "height": 320,
-        "mark": { "type": "line", "point": true },
+        "mark": {
+          "type": "line",
+          "color": "#111827"
+        },
         "encoding": {
-          "x": { "field": "year", "type": "quantitative", "axis": { "format": "d", "title": "Year" } },
-          "y": { "field": "cases", "type": "quantitative", "scale": { "type": "log" }, "axis": { "title": "Confirmed cases (log scale)" } },
-          "tooltip": [{ "field": "year", "type": "quantitative", "format": "d" }, { "field": "cases", "type": "quantitative", "format": "," }, { "field": "provisional", "type": "nominal" }]
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "axis": {
+              "format": "d",
+              "title": null
+            },
+            "scale": {
+              "domain": [
+                1962,
+                2026
+              ],
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "cases",
+            "type": "quantitative",
+            "scale": {
+              "type": "log"
+            },
+            "axis": {
+              "title": "Confirmed cases (log scale)"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "cases",
+              "type": "quantitative",
+              "format": ",",
+              "title": "Cases"
+            },
+            {
+              "field": "provisional",
+              "type": "nominal",
+              "title": "Provisional"
+            }
+          ]
         }
-      }
+      },
+      "description": "Confirmed measles cases per year, log scale (each gridline step is ten times the one below). The latest two years are provisional; the current year is the year to date."
     }
   ]
 }
