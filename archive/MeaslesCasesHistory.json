@@ -1,7 +1,6 @@
 {
-"lastUpdated": "December 03, 2026", 
-"data": [{"cases":"1"},
-{"year":"1962","cases":"481530"},
+"lastUpdated": "December 10, 2026", 
+"data": [{"year":"1962","cases":"481530"},
 {"year":"1963","cases":"385156"},
 {"year":"1964","cases":"458083"},
 {"year":"1965","cases":"261904"},
@@ -65,5 +64,5 @@
 {"year":"2023","cases":"59"},
 {"year":"2024","cases":"285"},
 {"year":"2025","cases":"2289"},
-{"year":"2026","cases":"6943"}]}
+{"year":"2026","cases":"7828"}]}
 
