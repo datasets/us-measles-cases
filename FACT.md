@@ -1,17 +1,17 @@
 # Fact-check sheet: us-measles-cases
 
-Snapshot: CDC update of 20 November 2026 (files say `lastUpdated: November 19, 2026`), retrieved 2026-11-22.
+Snapshot: CDC update of 10 December 2026 (files say `lastUpdated: December 10, 2026`), retrieved 2026-12-12. README prose rounds these (7,800; 4,500; 9,600) per the writing rules; exact values below.
 
 ## Claim (README "What stands out")
 
-In 2026 so far the US has had 5,838 confirmed measles cases, more than all 4,485 cases in the 25 years from 2000 to 2024 combined. It is the highest yearly count since 1991, when there were 9,643. The 2026 figure is provisional.
+By 10 December 2026 the US had about 7,800 confirmed measles cases this year, more than the 4,500 cases of the 25 years from 2000 to 2024 put together. It is the highest yearly count since 1991, when there were about 9,600. The 2026 figure is provisional and still rising.
 
 ## Numbers
 
-- 2026 cases (year to date): 5,838 (`data/annual-cases.csv`, matches CDC page headline "As of November 19, 2026, 5,838 confirmed* measles cases")
+- 2026 cases (year to date): 7,828 (`data/annual-cases.csv`, CDC update of December 10, 2026)
 - Sum of 2000 to 2024: 4,485
-- Most recent year with at least as many cases as 2026: 1991, 9,643 (no year 1992 to 2025 reaches 5,838)
-- Also in README: 2026 resident cases 5,820 across 47 jurisdictions; 18 visitor cases (5,838 minus 5,820); 45 cases in the week ending 2026-11-21; 1962: 481,530 (PACK alt text)
+- Most recent year with at least as many cases as 2026: 1991, 9,643 (no year 1992 to 2025 reaches 7,828)
+- Also in README: 2026 resident cases 7,809 across 47 jurisdictions; 19 visitor cases (7,828 minus 7,809); 255 cases in the week ending 2026-12-12; 1962: 481,530 (PACK alt text)
 - 2025: 2,289 (used in PACK)
 
 ## Recompute
