@@ -1,6 +1,6 @@
 {
-"lastUpdated": "December 10, 2026",
-"lastUpdated_esp": "10 de diciembre del 2026",
+"lastUpdated": "December 17, 2026",
+"lastUpdated_esp": "17 de diciembre del 2026",
 "data": [{"year":"1985","cases":"2822","filter":"1985-Present*","filter_esp":"1985-Presente*"},
 {"year":"1986","cases":"6255","filter":"1985-Present*","filter_esp":"1985-Presente*"},
 {"year":"1987","cases":"3652","filter":"1985-Present*","filter_esp":"1985-Presente*"},
@@ -68,7 +68,7 @@
 {"year":"2024","cases":"285","filter":"2000-Present*","filter_esp":"2000-Presente*"},
 {"year":"2025","cases":"2289","filter":"1985-Present*","filter_esp":"1985-Presente*"},
 {"year":"2025","cases":"2289","filter":"2000-Present*","filter_esp":"2000-Presente*"},
-{"year":"2026","cases":"7828","filter":"1985-Present*","filter_esp":"1985-Presente*"},
-{"year":"2026","cases":"7828","filter":"2000-Present*","filter_esp":"2000-Presente*"}]
+{"year":"2026","cases":"9210","filter":"1985-Present*","filter_esp":"1985-Presente*"},
+{"year":"2026","cases":"9210","filter":"2000-Present*","filter_esp":"2000-Presente*"}]
 }
 

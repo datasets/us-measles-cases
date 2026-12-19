@@ -40,19 +40,19 @@ Idaho,2025,14
 Idaho,2026,4
 Illinois,2024,67
 Illinois,2025,14
-Illinois,2026,32
+Illinois,2026,33
 Indiana,2024,1
 Indiana,2025,10
-Indiana,2026,324
+Indiana,2026,404
 Iowa,2024,0
 Iowa,2025,9
-Iowa,2026,90
+Iowa,2026,89
 Kansas,2024,0
 Kansas,2025,91
 Kansas,2026,40
 Kentucky,2024,0
 Kentucky,2025,13
-Kentucky,2026,306
+Kentucky,2026,318
 Louisiana,2024,2
 Louisiana,2025,3
 Louisiana,2026,1
@@ -67,19 +67,19 @@ Massachusetts,2025,0
 Massachusetts,2026,2
 Michigan,2024,7
 Michigan,2025,29
-Michigan,2026,52
+Michigan,2026,71
 Minnesota,2024,65
 Minnesota,2025,26
-Minnesota,2026,310
+Minnesota,2026,330
 Mississippi,2024,0
 Mississippi,2025,0
 Mississippi,2026,0
 Missouri,2024,2
 Missouri,2025,6
-Missouri,2026,44
+Missouri,2026,59
 Montana,2024,0
 Montana,2025,36
-Montana,2026,11
+Montana,2026,12
 Nebraska,2024,0
 Nebraska,2025,5
 Nebraska,2026,1
@@ -97,7 +97,7 @@ New Mexico,2025,100
 New Mexico,2026,18
 New York,2024,1
 New York,2025,26
-New York,2026,365
+New York,2026,449
 New York City,2024,13
 New York City,2025,15
 New York City,2026,7
@@ -109,7 +109,7 @@ North Dakota,2025,36
 North Dakota,2026,38
 Ohio,2024,7
 Ohio,2025,40
-Ohio,2026,318
+Ohio,2026,366
 Oklahoma,2024,1
 Oklahoma,2025,17
 Oklahoma,2026,1
@@ -118,7 +118,7 @@ Oregon,2025,1
 Oregon,2026,57
 Pennsylvania,2024,6
 Pennsylvania,2025,16
-Pennsylvania,2026,1891
+Pennsylvania,2026,1967
 Rhode Island,2024,0
 Rhode Island,2025,1
 Rhode Island,2026,1
@@ -130,7 +130,7 @@ South Dakota,2025,16
 South Dakota,2026,11
 Tennessee,2024,4
 Tennessee,2025,8
-Tennessee,2026,11
+Tennessee,2026,12
 Texas,2024,1
 Texas,2025,803
 Texas,2026,192
@@ -142,16 +142,16 @@ Vermont,2025,2
 Vermont,2026,16
 Virginia,2024,1
 Virginia,2025,6
-Virginia,2026,232
+Virginia,2026,245
 Washington,2024,6
 Washington,2025,11
 Washington,2026,58
 West Virginia,2024,1
 West Virginia,2025,0
-West Virginia,2026,6
+West Virginia,2026,7
 Wisconsin,2024,1
 Wisconsin,2025,36
-Wisconsin,2026,1647
+Wisconsin,2026,2614
 Wyoming,2024,0
 Wyoming,2025,15
-Wyoming,2026,3
+Wyoming,2026,48
