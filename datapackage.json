@@ -1,7 +1,7 @@
 {
   "name": "us-measles-cases",
   "title": "US Measles Cases (CDC)",
-  "description": "The US has had nearly 8,000 measles cases in 2026 so far, the most since 1991 and up from 59 in 2023. Confirmed cases each year since 1962, each week since 2022 and by state, from the CDC, updated weekly.",
+  "description": "The US has had more than 9,000 measles cases in 2026 so far, the most since 1991 and up from 59 in 2023. Confirmed cases each year since 1962, each week since 2022 and by state, from the CDC, updated weekly.",
   "status": "monitored",
   "homepage": "https://www.cdc.gov/measles/data-research/index.html",
   "keywords": ["measles", "public health", "infectious disease", "vaccination", "CDC", "United States"],
