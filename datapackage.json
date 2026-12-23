@@ -4,7 +4,14 @@
   "description": "The US has had more than 9,000 measles cases in 2026 so far, the most since 1991 and up from 59 in 2023. Confirmed cases each year since 1962, each week since 2022 and by state, from the CDC, updated weekly.",
   "status": "monitored",
   "homepage": "https://www.cdc.gov/measles/data-research/index.html",
-  "keywords": ["measles", "public health", "infectious disease", "vaccination", "CDC", "United States"],
+  "keywords": [
+    "measles",
+    "public health",
+    "infectious disease",
+    "vaccination",
+    "CDC",
+    "United States"
+  ],
   "licenses": [
     {
       "name": "US-PD",
@@ -45,11 +52,25 @@
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "year", "type": "year", "description": "Calendar year, assigned by CDC from the MMWR week of rash onset." },
-          { "name": "cases", "type": "integer", "description": "Confirmed measles cases reported to CDC, including cases in international visitors. The current year is year to date." },
-          { "name": "provisional", "type": "boolean", "description": "true for the latest two years, which CDC labels preliminary and subject to change." }
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year, assigned by CDC from the MMWR week of rash onset."
+          },
+          {
+            "name": "cases",
+            "type": "integer",
+            "description": "Confirmed measles cases reported to CDC, including cases in international visitors. The current year is year to date."
+          },
+          {
+            "name": "provisional",
+            "type": "boolean",
+            "description": "true for the latest two years, which CDC labels preliminary and subject to change."
+          }
         ],
-        "primaryKey": ["year"]
+        "primaryKey": [
+          "year"
+        ]
       }
     },
     {
@@ -61,14 +82,40 @@
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "week_start", "type": "date", "description": "First day (Sunday) of the MMWR week of rash onset." },
-          { "name": "week_end", "type": "date", "description": "Last day (Saturday) of the MMWR week." },
-          { "name": "mmwr_year", "type": "integer", "description": "MMWR year: the calendar year containing the week's Wednesday." },
-          { "name": "mmwr_week", "type": "integer", "description": "MMWR week number within mmwr_year, counted from 1 (derived)." },
-          { "name": "cases", "type": "integer", "description": "Confirmed cases with rash onset in this week. Recent weeks are incomplete and rise as reports arrive." },
-          { "name": "cumulative", "type": "integer", "description": "Running total of cases in mmwr_year up to and including this week (derived)." }
+          {
+            "name": "week_start",
+            "type": "date",
+            "description": "First day (Sunday) of the MMWR week of rash onset."
+          },
+          {
+            "name": "week_end",
+            "type": "date",
+            "description": "Last day (Saturday) of the MMWR week."
+          },
+          {
+            "name": "mmwr_year",
+            "type": "integer",
+            "description": "MMWR year: the calendar year containing the week's Wednesday."
+          },
+          {
+            "name": "mmwr_week",
+            "type": "integer",
+            "description": "MMWR week number within mmwr_year, counted from 1 (derived)."
+          },
+          {
+            "name": "cases",
+            "type": "integer",
+            "description": "Confirmed cases with rash onset in this week. Recent weeks are incomplete and rise as reports arrive."
+          },
+          {
+            "name": "cumulative",
+            "type": "integer",
+            "description": "Running total of cases in mmwr_year up to and including this week (derived)."
+          }
         ],
-        "primaryKey": ["week_start"]
+        "primaryKey": [
+          "week_start"
+        ]
       }
     },
     {
@@ -80,11 +127,26 @@
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "jurisdiction", "type": "string", "description": "Reporting jurisdiction: the 50 states, the District of Columbia, and New York City (counted separately from New York State)." },
-          { "name": "year", "type": "integer", "description": "Year of rash onset." },
-          { "name": "cases", "type": "integer", "description": "Confirmed cases among US residents reported by this jurisdiction. Excludes international visitors, so totals are slightly below the national count." }
+          {
+            "name": "jurisdiction",
+            "type": "string",
+            "description": "Reporting jurisdiction: the 50 states, the District of Columbia, and New York City (counted separately from New York State)."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of rash onset."
+          },
+          {
+            "name": "cases",
+            "type": "integer",
+            "description": "Confirmed cases among US residents reported by this jurisdiction. Excludes international visitors, so totals are slightly below the national count."
+          }
         ],
-        "primaryKey": ["jurisdiction", "year"]
+        "primaryKey": [
+          "jurisdiction",
+          "year"
+        ]
       }
     }
   ],
@@ -126,7 +188,16 @@
               "type": "log"
             },
             "axis": {
-              "title": "Confirmed cases (log scale)"
+              "title": "Confirmed cases (log scale)",
+              "values": [
+                10,
+                100,
+                1000,
+                10000,
+                100000,
+                1000000
+              ],
+              "format": ",d"
             }
           },
           "tooltip": [
