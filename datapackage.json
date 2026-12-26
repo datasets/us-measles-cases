@@ -167,17 +167,14 @@
         },
         "encoding": {
           "x": {
-            "field": "year",
+            "field": "yr",
             "type": "quantitative",
             "axis": {
               "format": "d",
               "title": null
             },
             "scale": {
-              "domain": [
-                1962,
-                2026
-              ],
+              "domainMin": 1962,
               "nice": false
             }
           },
@@ -202,7 +199,7 @@
           },
           "tooltip": [
             {
-              "field": "year",
+              "field": "yr",
               "type": "quantitative",
               "format": "d",
               "title": "Year"
@@ -219,9 +216,18 @@
               "title": "Provisional"
             }
           ]
-        }
+        },
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr <= 2026 || datum.yr < year(now())"
+          }
+        ]
       },
-      "description": "Confirmed measles cases per year, log scale: 10, 100, 1,000 and 10,000 are equally spaced. The latest two years are provisional; the current year is the year to date."
+      "description": "Confirmed measles cases per year, log scale: 10, 100, 1,000 and 10,000 are equally spaced. The latest two years are provisional. A new year is added once it has ended."
     }
   ]
 }
