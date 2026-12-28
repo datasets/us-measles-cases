@@ -8,6 +8,10 @@ By 17 December 2026 the US had about 9,200 confirmed measles cases this year, tw
 
 CDC's page now says that sustained measles spread lasting at least 12 months led the US to lose its measles elimination status in 2026. The Pan American Health Organization (PAHO) announced on 17 November 2026 that endemic transmission had been re-established in Bolivia, Mexico and the United States, so all three lost elimination status ([PAHO announcement](https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards)). That decision rests on one virus lineage circulating for 12 months or more, not on the case counts here.
 
+## Stories from this data
+
+- [Why did the United States lose its measles elimination status?](https://datahub.io/blog/us-measles-elimination-lost): The US declared measles eliminated in 2000 and lost that status in November 2026. It had about 9,200 cases by mid-December, more than in any year since 1991. But the decision turned on something other than the number of cases.
+
 ## Data
 
 - `data/annual-cases.csv`: `year`, `cases`, `provisional`. One row per year, 1962 to the current year. Cases include international visitors diagnosed in the US. `provisional` is true for the latest two years, which CDC labels preliminary and subject to change.
